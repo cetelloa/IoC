@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "pa2_prueba_ct/src",
+        "IoC/app/src/main/java/ioc",
+        "prueba_contenedor/app/src/main/java/prueba_contenedor"
+    ],
+    "java.compile.nullAnalysis.mode": "automatic"
+}
